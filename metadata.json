@@ -1,0 +1,6 @@
+{
+  "name": "Sports Tournament",
+  "description": "Esports and Free Fire tournament platform with match lobbies, automated slot selection, manual UPI wallet verification, and tiered Master and Manager admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
