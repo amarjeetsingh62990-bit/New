@@ -2142,6 +2142,14 @@ async function startServer(): Promise<void> {
     });
   });
 
+  app.get('/api/health', (_req: Request, res: Response) => {
+    res.json({ ok: true, masterAdminClaimed: store.masterAdmin !== null });
+  });
+
+  app.use('/api', (_req: Request, res: Response) => {
+    res.status(404).json({ error: 'API endpoint not found.' });
+  });
+
   // Vite Dev Middleware or Static Production Build
   const isProd = process.env.NODE_ENV === 'production';
   if (!isProd) {
